@@ -1,0 +1,53 @@
+# =====================================================================
+# Bookstack-Importer configuration example
+# Copy this file to "config.cfg" and fill in your values:
+#     cp config.cfg.example config.cfg   (Linux/macOS)
+#     Copy-Item config.cfg.example config.cfg   (PowerShell)
+# Never commit config.cfg: it contains credentials.
+# =====================================================================
+
+# ----- BookStack connection -----
+# Host/IP and port of your BookStack instance.
+hostname=192.168.1.10
+port_number=8080
+
+# API token (Settings > API Tokens in BookStack).
+token_id=YOUR_TOKEN_ID_HERE
+token_secret=YOUR_TOKEN_SECRET_HERE
+
+# ----- Source and destination -----
+# Path to the .md file or folder containing the markdowns to import.
+source_path=C:\path\to\your\documents
+
+# Target shelf and book. Created automatically if they don't exist.
+estante=My Shelf
+livro=My Book
+
+# Custom page title (optional).
+# Leave blank, "No", "False", or "0" to use the filename as the title.
+# Applied when source_path is a single .md file, OR a folder with exactly 1 file.
+# Ignored when source_path is a folder with multiple files.
+titulo=
+
+# ===== Markdown formatting =====
+# Accepted values: true/false, on/off, 1/0. Missing key = uses the default shown.
+# (comments must be on their own line, starting with #)
+
+# demote headings (# -> ##) to avoid conflict with the page H1  [default: true]
+fmt_demote_headings=true
+# number headings hierarchically (1., 1.1., 1.2. ...)  [default: false]
+fmt_number_headings=false
+# collapsible blocks  :::details Title ... :::  [default: true]
+fmt_collapsible=true
+# keyword paragraphs (WARNING:, NOTE:, TIP: ...)  [default: true]
+fmt_callouts=true
+# GitHub-style admonitions:  > [!NOTE]  [default: true]
+fmt_admonitions=true
+# keyboard keys ++Ctrl+C++ -> <kbd>  [default: true]
+fmt_keyboard_keys=true
+# text highlight ==text== -> <mark>  [default: true]
+fmt_highlight=true
+# emoji shortcodes :rocket: (English and Portuguese)  [default: true]
+fmt_emoji=true
+# smart typography: -- ... -> (c)  (may affect technical text)  [default: false]
+fmt_typography=false

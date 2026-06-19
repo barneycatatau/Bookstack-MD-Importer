@@ -1,0 +1,5 @@
+# Credenciais / configuracao local (use config.cfg.example como modelo)
+config.cfg
+
+# Python
+__pycache__/
